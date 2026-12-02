@@ -4,7 +4,15 @@
     <title>Apple Firmware Updates</title>
     <link>https://www.apple.com</link>
     <description>Latest Apple firmware updates found by checker script.</description>
-    <lastBuildDate>Wed, 18 Nov 2026 19:23:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:53:09 GMT</lastBuildDate>
+    <item>
+      <title>HomeAccessory17,1, HomeAccessory17,2 - 27.2.2 (24V560)</title>
+      <link>https://updates.cdn-apple.com/2026FallFCS/9bc5f67d-538f-47d1-b135-a140efadcdd8/HomeAccessory17,1,HomeAccessory17,2_27.2.2_24V560_Restore.ipsw</link>
+      <guid>https://updates.cdn-apple.com/2026FallFCS/9bc5f67d-538f-47d1-b135-a140efadcdd8/HomeAccessory17,1,HomeAccessory17,2_27.2.2_24V560_Restore.ipsw</guid>
+      <pubDate>Wed, 02 Dec 2026 18:53:09 GMT</pubDate>
+      <description>Build: 24V560, SHA1: aa2107ab53c3d6d3bf3e66389c0603aded4d08c4</description>
+      <enclosure url="https://updates.cdn-apple.com/2026FallFCS/9bc5f67d-538f-47d1-b135-a140efadcdd8/HomeAccessory17,1,HomeAccessory17,2_27.2.2_24V560_Restore.ipsw" type="application/x-ipsw" length="0" />
+    </item>
     <item>
       <title>HomeAccessory17,1, HomeAccessory17,2 - 27.2.1 (24V553)</title>
       <link>https://updates.cdn-apple.com/2026FallFCS/b1145bc0-f8a3-4685-a573-1b1c2ba18142/HomeAccessory17,1,HomeAccessory17,2_27.2.1_24V553_Restore.ipsw</link>
@@ -28,14 +36,6 @@
       <pubDate>Fri, 13 Nov 2026 19:53:03 GMT</pubDate>
       <description>Build: 24K157, SHA1: d538726ad1497900e999049fd4357de5b43eb73b</description>
       <enclosure url="https://updates.cdn-apple.com/2026FallFCS/8074eaa3-74fc-4d64-bdda-00e527a80b85/AudioAccessory11,1_27.2.1_24K157_Restore.ipsw" type="application/x-ipsw" length="0" />
-    </item>
-    <item>
-      <title>HomeAccessory17,1, HomeAccessory17,2 - 27.2 (24V526)</title>
-      <link>https://updates.cdn-apple.com/2026FallFCS/ec218b18-4303-46a2-9bb0-95b159169149/HomeAccessory17,1,HomeAccessory17,2_27.2_24V526_Restore.ipsw</link>
-      <guid>https://updates.cdn-apple.com/2026FallFCS/ec218b18-4303-46a2-9bb0-95b159169149/HomeAccessory17,1,HomeAccessory17,2_27.2_24V526_Restore.ipsw</guid>
-      <pubDate>Thu, 12 Nov 2026 19:38:04 GMT</pubDate>
-      <description>Build: 24V526, SHA1: d8cb13d81c0b1becde143cd396042d4ae9e7f72e</description>
-      <enclosure url="https://updates.cdn-apple.com/2026FallFCS/ec218b18-4303-46a2-9bb0-95b159169149/HomeAccessory17,1,HomeAccessory17,2_27.2_24V526_Restore.ipsw" type="application/x-ipsw" length="0" />
     </item>
   </channel>
 </rss>
